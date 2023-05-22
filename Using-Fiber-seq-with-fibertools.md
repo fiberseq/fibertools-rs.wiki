@@ -7,6 +7,8 @@ ft predict-m6a -t 16 input.ccs.bam output.fiberseq.bam
 ```
 This will both make m6A calls and identify nucleosomes on each fiber. This data can then be extracted using `ft extract`. 
 
+**Note**, the input **CCS bam must have average kinetics** to be able to call m6A. 
+
 # QC your fibertools bam file
 
 TODO
