@@ -10,5 +10,10 @@ This will both make m6A calls and identify nucleosomes on each fiber. This data 
 **Note**, the input **CCS bam must have average kinetics** to be able to call m6A. 
 
 # QC your fibertools bam file
+To run our automated QC first create the a table with all the fiber-seq data:
+```
+ft extract -t 8 <input.bam> --all - | bgzip -@ 8 > sample_name.fiberseq.all.tbl.gz
+```
+And then use our [QC script](https://github.com/fiberseq/fiberseq-qc) to generate a series of QC plots. e.g.
+![https://github.com/fiberseq/fiberseq-qc/blob/main/share/ss-full.png](https://github.com/fiberseq/fiberseq-qc/blob/main/share/ss-full.png)
 
-TODO
