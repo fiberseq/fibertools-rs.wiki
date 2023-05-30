@@ -1,6 +1,6 @@
 Welcome to the fibertools-rs wiki!
 
-# Processing Fiber-seq data with fibertools
+# Calling m6A marks with fibertools
 To create useable Fiber-seq data you must first call m6A mods on the PacBio CCS bam using fibertools-rs. First install [fibertools-rs](https://github.com/fiberseq/fibertools-rs/) with bioconda and then process your bam file using the prediction command. 
 ```bash
 ft predict-m6a -t 16 input.ccs.bam output.fiberseq.bam 
