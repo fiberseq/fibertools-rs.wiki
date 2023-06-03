@@ -9,6 +9,9 @@ This will both make m6A calls and identify nucleosomes on each fiber. This data 
 
 **Note**, the input **CCS bam must have average kinetics** to be able to call m6A. 
 
+# Alignment
+Please use [pbmm2](https://github.com/PacificBiosciences/pbmm2) for alignment.
+
 # QC your fibertools bam file
 To run our automated QC first create the a table with all the fiber-seq data:
 ```
